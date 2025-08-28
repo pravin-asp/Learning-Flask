@@ -1,4 +1,4 @@
-#Docker file for creating the image.
+#Docker file for creating the docker image to run the application.
 FROM python:3.13.2
 EXPOSE 5000
 WORKDIR /app
